@@ -1,0 +1,25 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Database exports and local backups
+*.dmp
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials and environment files
+.env
+.env.*
+secrets.*
+credentials.*
