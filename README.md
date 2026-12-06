@@ -119,3 +119,27 @@ The scripts are designed for Oracle Database. Adjust schema and file-import sett
 - Add customer retention and cohort analysis.
 - Add time-series reporting.
 - Improve analytical reporting with additional window functions.
+
+
+
+## Database Structure
+
+![Database Tables](screenshots/01_database_tables.png)
+
+## Data Profiling
+
+![Data Profiling Results](screenshots/02_data_profiling.png)
+
+## Star Schema
+
+![Star Schema](screenshots/04_star_schema.png)
+
+## Star Schema Join
+
+![Star Schema Join](screenshots/05_star_schema_join.png)
+
+## Business Analysis
+
+![Country Revenue](screenshots/06_country_revenue.png)
+
+![Top Products](screenshots/07_top_products.png)
