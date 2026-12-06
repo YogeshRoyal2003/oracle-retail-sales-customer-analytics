@@ -140,6 +140,6 @@ The scripts are designed for Oracle Database. Adjust schema and file-import sett
 
 ## Business Analysis
 
-![Country Revenue](screenshots/05_country_revenue.png)
+![Country Revenue](screenshots/05_country_wise_revenue.png)
 
 ![Top Products](screenshots/06_top_products.png)
